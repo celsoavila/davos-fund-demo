@@ -1,0 +1,7 @@
+from,bucket,n_states,stay,stay_pct,exit_flat,exit_flat_pct,flip,flip_pct
+long,small,4340,1601,0.3688940092165899,2739,0.6311059907834101,0,0.0
+long,medium,3255,1421,0.43655913978494626,1834,0.5634408602150538,0,0.0
+long,large,3255,1455,0.4470046082949309,1800,0.5529953917050692,0,0.0
+short,small,0,0,,0,,0,
+short,medium,0,0,,0,,0,
+short,large,0,0,,0,,0,

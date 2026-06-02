@@ -1,0 +1,2 @@
+tag,num_days,years_equivalent,total_return_portfolio,total_return_rf,cagr_portfolio,cagr_rf,annualized_vol_portfolio,annualized_vol_excess,sharpe_ratio_excess,max_drawdown_portfolio,max_drawdown_rf,calmar_ratio_portfolio,hit_ratio_portfolio,best_daily_return,worst_daily_return
+adj,1086,4.309523809523809,7.916461365622611,0.6839148766078613,0.6614476619645171,0.12853822595979358,0.15121194162914262,0.15117762448898325,2.636320401706981,-0.08810502071445481,0.0,7.507491135019934,0.5911602209944752,0.04222484243142235,-0.03684631737033107

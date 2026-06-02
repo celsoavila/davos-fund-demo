@@ -1,0 +1,10 @@
+industry_sector,n_transitions,n_long_states,n_short_states,stay_long_pct,stay_short_pct
+"Consumer, Cyclical",2253,2253,0,0.42609853528628494,
+"Consumer, Non-cyclical",1791,1791,0,0.40424343941931884,
+Industrial,1583,1583,0,0.4339861023373342,
+Financial,1581,1581,0,0.3902593295382669,
+Utilities,1262,1262,0,0.38589540412044376,
+Energy,753,753,0,0.40106241699867196,
+Basic Materials,532,532,0,0.5733082706766918,
+Diversified,489,489,0,0.3987730061349693,
+Technology,412,412,0,0.3446601941747573,

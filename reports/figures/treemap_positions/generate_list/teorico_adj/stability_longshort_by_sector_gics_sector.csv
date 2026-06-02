@@ -1,0 +1,11 @@
+gics_sector,n_transitions,n_long_states,n_short_states,stay_long_pct,stay_short_pct
+Industrials,2034,2034,0,0.47050147492625366,
+Consumer Discretionary,1693,1693,0,0.4004725339633786,
+Materials,1600,1600,0,0.445625,
+Utilities,1262,1262,0,0.38589540412044376,
+Financials,909,909,0,0.38283828382838286,
+Consumer Staples,839,839,0,0.4541120381406436,
+Real Estate,652,652,0,0.40644171779141103,
+Energy,628,628,0,0.3853503184713376,
+Information Technology,531,531,0,0.3145009416195857,
+Health Care,508,508,0,0.3562992125984252,
