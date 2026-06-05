@@ -27,6 +27,10 @@ nav = st.navigation(
             p("bt_attribution.py", "Asset Attribution",  ":material/assignment_ind:"),
             p("bt_strategies.py",  "Strategy Comparison", ":material/compare_arrows:"),
         ],
+        "T60 Operations": [
+            p("t60_pnl_timeseries.py", "PnL Timeseries",  ":material/show_chart:"),
+            p("t60_pnl_per_asset.py",  "PnL per Asset",   ":material/search:"),
+        ],
         "Visualizacao": [
             p("viz_treemaps.py",   "Treemaps",          ":material/map:"),
             p("viz_net_delta.py",  "Net Delta",         ":material/swap_vert:"),
